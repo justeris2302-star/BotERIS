@@ -1,0 +1,14 @@
+{
+"token": "MTUzODA5NTc3Mzk5NTEwNjMwNA.GC9CQc.EYvGIEXiCi5JLxd_YDAOOd7qi1RcyJVRHMRPmY",
+"prefix": "-",
+"ownerId": "1241201545975038063",
+"cooldownMinutes": 1,
+"packPrices": {
+"basic": 100,
+"advanced": 300,
+"premium": 800,
+"master": 2000,
+"divine": 5000
+}
+}
+

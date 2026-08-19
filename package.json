@@ -1,0 +1,1 @@
+{"name":"sirE","version":"2.0.0","description":"Discord Bot Event Gacha System","main":"index.js","scripts":{"start":"node index.js"},"dependencies":{"discord.js":"^14.27.0","node-cron":"^3.0.3"}}
