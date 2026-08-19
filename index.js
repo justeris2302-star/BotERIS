@@ -1,3 +1,16 @@
+const express = require('express');
+const app = express();
+const PORT = process.env.PORT || 3000;
+
+// Tạo một trang web đơn giản khi có ai truy cập link web trên Render
+app.get('/', (req, res) => {
+    res.send('🤖 Bot Discord Gacha đang hoạt động 24/7 bình thường!');
+});
+
+// Lắng nghe cổng mạng mà Render cung cấp
+app.listen(PORT, () => {
+    console.log(`🌐 Web server đang chạy trên cổng ${PORT}`);
+});
 const { Client, GatewayIntentBits, EmbedBuilder, ActionRowBuilder, ButtonBuilder, ButtonStyle, REST, Routes, ModalBuilder, TextInputBuilder, TextInputStyle } = require('discord.js');
 const fs = require('fs');
 const cron = require('node-cron');
